@@ -74,7 +74,7 @@
 - [Moli Web Research](https://github.com/assistifyai405/moli-webonderzoek) - 저장된 웹페이지 스냅샷 두 개를 비교하는 베타 버전의 로컬 MCP 도구입니다.
 - [molisnap](https://github.com/7a6163/molisnap) - 싱글 페이지 앱을 검색 크롤러와 AI 봇이 읽을 수 있는 HTML로 미리 렌더링합니다.
 - [PageSift](https://github.com/YOLOW92/pagesift) - Lightpanda가 읽지 못하는 iframe 콘텐츠를 Moli로 가져옵니다.
-- [skrape{it}](https://docs.skrape.it/moli) - Moli를 자동으로 설정해 Kotlin/JVM 앱에서 동적 콘텐츠가 로드될 때까지 기다린 뒤 CSS 선택자로 내용을 추출할 수 있습니다.
+- [skrape{it}](https://docs.skrape.it/moli) - JVM에서 동적 웹 페이지를 스크래핑하도록 Moli를 자동으로 설정하며, Kotlin Multiplatform 미리 보기 버전에서는 같은 스크래퍼를 Android 및 iOS 앱 안에서 직접 실행할 수 있습니다.
 - [Smart Tool](https://github.com/AllanSantos-DV/smart-tool-dist) - Windows 코딩 에이전트가 HTTP 요청만으로 본문을 얻지 못하면 Moli를 사용할 수 있습니다.
 - [stvdy](https://github.com/jettapindika/stvdy) - Exa에서 본문을 가져오지 못하면 Moli로 웹페이지를 학습 자료로 가져옵니다.
 - [Vanilla](https://github.com/easylearnfromtw/vanilla) - 외부로 나가는 네트워크 트래픽을 격리한 뒤 Moli를 켜서 공개 웹페이지 본문을 가져올 수 있습니다.
