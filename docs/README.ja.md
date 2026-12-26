@@ -74,6 +74,7 @@
 - [Moli Web Research](https://github.com/assistifyai405/moli-webonderzoek) - 保存したウェブページのスナップショットを比較できる、ベータ版のローカル MCP ツールです。
 - [molisnap](https://github.com/7a6163/molisnap) - シングルページアプリを事前に描画して、検索クローラーや AI ボットが読める HTML にします。
 - [PageSift](https://github.com/YOLOW92/pagesift) - Lightpanda で読み取れない iframe の内容を Moli で取得します。
+- [skrape{it}](https://docs.skrape.it/moli) - Moli を自動でセットアップし、Kotlin/JVM アプリで動的コンテンツの読み込みを待ってから CSS セレクターで内容を抽出できます。
 - [Smart Tool](https://github.com/AllanSantos-DV/smart-tool-dist) - Windows のコーディングエージェントが HTTP だけで本文を取得できないときに Moli を使えます。
 - [stvdy](https://github.com/jettapindika/stvdy) - Exa で本文を取得できないときは、Moli でウェブページを学習資料として取り込みます。
 - [Vanilla](https://github.com/easylearnfromtw/vanilla) - 外向きの通信を隔離した環境で、Moli を有効にして公開ウェブページの本文を取り込めます。
